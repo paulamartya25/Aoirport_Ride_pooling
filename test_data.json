@@ -1,0 +1,32 @@
+[
+  {
+    "scenario": "Standard Booking",
+    "payload": {
+      "passenger_name": "Amartya",
+      "dest_x": 15.0,
+      "dest_y": 25.0,
+      "luggage_count": 2,
+      "seat_count": 1
+    }
+  },
+  {
+    "scenario": "Large Group (Van Request)",
+    "payload": {
+      "passenger_name": "Group_Alpha",
+      "dest_x": 5.5,
+      "dest_y": 10.2,
+      "luggage_count": 4,
+      "seat_count": 4
+    }
+  },
+  {
+    "scenario": "Waitlist Trigger (No seats left)",
+    "payload": {
+      "passenger_name": "Late_Passenger",
+      "dest_x": 20.0,
+      "dest_y": 30.0,
+      "luggage_count": 1,
+      "seat_count": 2
+    }
+  }
+]
